@@ -1,10 +1,10 @@
-package com.zheng.demo.openapi.products.service;
+package com.github.sjacek.demo.openapi.products.service;
 
 import java.math.BigDecimal;
 import java.util.Random;
 
-import com.zheng.demo.openapi.products.api.v1.ProductsApiDelegate;
-import com.zheng.demo.openapi.products.api.v1.model.ProductDTO;
+import com.github.sjacek.demo.openapi.products.api.v1.ProductsApiDelegate;
+import com.github.sjacek.demo.openapi.products.api.v1.model.ProductDTO;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.ResponseEntity;

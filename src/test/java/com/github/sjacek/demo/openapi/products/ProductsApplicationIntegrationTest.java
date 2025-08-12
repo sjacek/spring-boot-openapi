@@ -1,11 +1,11 @@
-package com.zheng.demo.openapi.products;
+package com.github.sjacek.demo.openapi.products;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
 import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 
-import com.zheng.demo.openapi.products.api.v1.model.ProductDTO;
+import com.github.sjacek.demo.openapi.products.api.v1.model.ProductDTO;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
